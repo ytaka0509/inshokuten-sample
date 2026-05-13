@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>炭火焼肉 暁月 | 東京都港区南青山 A5ランク黒毛和牛・個室完備</title>
+<meta name="description" content="東京都港区南青山の炭火焼肉「暁月」。A5ランク黒毛和牛を産地直送。個室完備で接待・記念日に最適な一皿をお届けします。">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'base': '#1a1a1a',
+          'base-2': '#222222',
+          'base-3': '#2a2a2a',
+          'gold': '#c9a84c',
+          'gold-soft': '#d9bd6f',
+          'ivory': '#f3ecd8',
+        },
+        fontFamily: {
+          'serif-jp': ['"Noto Serif JP"', 'serif'],
+          'serif-en': ['"Cormorant Garamond"', 'serif'],
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Noto Serif JP', serif; background: #1a1a1a; color: #f3ecd8; }
+  .font-en { font-family: 'Cormorant Garamond', serif; letter-spacing: 0.08em; }
+  .gold-line::after { content: ''; display: block; width: 60px; height: 1px; background: #c9a84c; margin: 16px auto 0; }
+  .gold-line-left::after { content: ''; display: block; width: 60px; height: 1px; background: #c9a84c; margin-top: 16px; }
+  .hero-overlay { background: linear-gradient(180deg, rgba(26,26,26,0.55) 0%, rgba(26,26,26,0.80) 55%, rgba(26,26,26,0.97) 100%); }
+  .section-divider { background: linear-gradient(90deg, transparent, #c9a84c, transparent); height: 1px; }
+  .card-hover { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+  .card-hover:hover { transform: translateY(-6px); border-color: #c9a84c; box-shadow: 0 20px 40px -20px rgba(201,168,76,0.35); }
+  .btn-gold { background: #c9a84c; color: #1a1a1a; transition: background .25s ease, transform .25s ease; }
+  .btn-gold:hover { background: #d9bd6f; transform: translateY(-2px); }
+  .btn-outline-gold { border: 1px solid #c9a84c; color: #c9a84c; transition: all .25s ease; }
+  .btn-outline-gold:hover { background: #c9a84c; color: #1a1a1a; }
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 1s ease, transform 1s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+  /* Contact Form */
+  .cf-input { display: block; }
+  .cf-input.cf-invalid { border-color: rgba(239,68,68,0.7) !important; }
+  .select-wrap { position: relative; }
+  .select-wrap::after { content: '▾'; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: #c9a84c; pointer-events: none; font-size: 14px; }
+  input[type="date"].cf-input::-webkit-calendar-picker-indicator { filter: invert(0.75) sepia(1) saturate(2) hue-rotate(5deg); cursor: pointer; }
+  input[type="date"].cf-input { color-scheme: dark; }
+  .cf-radio { accent-color: #c9a84c; }
+</style>
+</head>
+<body class="bg-base text-ivory">
+
+<!-- ===== Header ===== -->
+<header class="fixed top-0 inset-x-0 z-50 bg-base/85 backdrop-blur border-b border-gold/20">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between">
+    <a href="#top" class="flex flex-col leading-tight">
+      <span class="font-en text-gold text-xs tracking-widest">AKATSUKI</span>
+      <span class="font-serif-jp text-ivory text-sm md:text-base font-medium">炭火焼肉 暁月</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm">
+      <a href="#about" class="hover:text-gold transition">こだわり</a>
+      <a href="#course" class="hover:text-gold transition">コース</a>
+      <a href="#menu" class="hover:text-gold transition">お品書き</a>
+      <a href="#room" class="hover:text-gold transition">個室</a>
+      <a href="#access" class="hover:text-gold transition">アクセス</a>
+      <a href="#contact" class="hover:text-gold transition">ご予約フォーム</a>
+    </nav>
+    <a href="#contact" class="btn-gold px-4 md:px-6 py-2 text-xs md:text-sm font-medium tracking-widest">ご予約</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="top" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <img src="image/ヒーローセクション用.jpeg" alt="A5ランク黒毛和牛のメインビジュアル" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 hero-overlay"></div>
+  <div class="absolute inset-0 flex items-center justify-center pointer-events-none z-10" style="transform: rotate(-20deg);">
+    <span class="font-en font-semibold select-none" style="font-size: clamp(5rem, 18vw, 14rem); color: rgba(255,255,255,0.13); letter-spacing: 0.15em; line-height: 1;">SAMPLE</span>
+  </div>
+
+  <div class="relative z-10 text-center px-6 max-w-4xl">
+    <p class="font-en text-ivory text-base md:text-lg tracking-[0.4em] mb-6 font-semibold">SUMIBI YAKINIKU - TOKYO</p>
+    <h1 class="font-serif-jp text-3xl md:text-5xl lg:text-6xl font-light leading-snug md:leading-tight text-ivory mb-8">
+      <span class="block">至福の一皿を、</span>
+      <span class="block mt-2">あなたに。</span>
+    </h1>
+    <div class="w-16 h-px bg-gold mx-auto mb-8"></div>
+    <p class="text-base md:text-lg text-ivory font-medium leading-relaxed mb-10 max-w-xl mx-auto">
+      産地直送のA5ランク黒毛和牛を、炭火と共に。<br class="hidden md:block">
+      東京・南青山で、特別な夜のひとときを。
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="#contact" class="btn-gold px-10 py-4 text-sm tracking-[0.2em] font-medium w-64 sm:w-auto">ご予約はこちら</a>
+      <a href="#course" class="btn-outline-gold px-10 py-4 text-sm tracking-[0.2em] font-medium w-64 sm:w-auto">コースを見る</a>
+    </div>
+  </div>
+
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-gold text-xs tracking-widest font-en animate-pulse">SCROLL</div>
+</section>
+
+<!-- ===== About / こだわり ===== -->
+<section id="about" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">OUR COMMITMENT</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">暁月の、こだわり</h2>
+      <p class="mt-8 text-ivory/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+        一頭買いだから叶う、最高の肉質。落ち着いた空間と、心を込めたおもてなし。<br class="hidden md:block">
+        三つのこだわりで、忘れられない夜をお約束いたします。
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- 肉質 -->
+      <div class="card-hover bg-base-2 border border-gold/20 overflow-hidden fade-in">
+        <div class="relative h-56 overflow-hidden">
+          <img src="image/こだわりセクション用（3選から抜粋）.jpeg" alt="A5ランク黒毛和牛の肉質" class="w-full h-full object-cover" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-base/60 to-transparent"></div>
+          <div class="absolute top-4 right-4 w-12 h-12 bg-gold text-base font-en text-xl flex items-center justify-center">01</div>
+        </div>
+        <div class="p-8 md:p-10 text-center">
+          <h3 class="font-serif-jp text-xl md:text-2xl mb-4 text-ivory">最高峰の肉質</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="text-ivory/70 text-sm leading-relaxed">
+            鹿児島・宮崎の指定牧場よりA5ランク黒毛和牛を一頭買いで産地直送。芸術品のような霜降りと、口溶けの旨みをご堪能ください。
+          </p>
+        </div>
+      </div>
+      <!-- 空間 -->
+      <div class="card-hover bg-base-2 border border-gold/20 overflow-hidden fade-in">
+        <div class="relative h-56 overflow-hidden">
+          <img src="image/こだわりセクション用（3選から抜粋）_2.jpeg" alt="暁月の落ち着いた空間" class="w-full h-full object-cover" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-base/60 to-transparent"></div>
+          <div class="absolute top-4 right-4 w-12 h-12 bg-gold text-base font-en text-xl flex items-center justify-center">02</div>
+        </div>
+        <div class="p-8 md:p-10 text-center">
+          <h3 class="font-serif-jp text-xl md:text-2xl mb-4 text-ivory">寛ぎの個室空間</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="text-ivory/70 text-sm leading-relaxed">
+            和の趣を残した完全個室を全席に。接待や記念日に相応しい、静謐な時間と上質な空気をご用意いたします。
+          </p>
+        </div>
+      </div>
+      <!-- おもてなし -->
+      <div class="card-hover bg-base-2 border border-gold/20 overflow-hidden fade-in">
+        <div class="relative h-56 overflow-hidden">
+          <img src="image/個室紹介用.jpeg" alt="心を込めたおもてなし" class="w-full h-full object-cover" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-base/60 to-transparent"></div>
+          <div class="absolute top-4 right-4 w-12 h-12 bg-gold text-base font-en text-xl flex items-center justify-center">03</div>
+        </div>
+        <div class="p-8 md:p-10 text-center">
+          <h3 class="font-serif-jp text-xl md:text-2xl mb-4 text-ivory">心のおもてなし</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="text-ivory/70 text-sm leading-relaxed">
+            熟練の職人が、お肉一枚一枚を最適な火入れで。お客様一人ひとりに寄り添う、丁寧なサーブをお約束します。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== Course ===== -->
+<section id="course" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">RECOMMENDED COURSE</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">おすすめコース</h2>
+      <p class="mt-8 text-ivory/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+        ご利用シーンに合わせ、三つの厳選コースをご用意しております。<br class="hidden md:block">
+        いずれも記念日や接待にふさわしい逸品揃いです。
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- 月 -->
+      <div class="card-hover bg-base-2 border border-gold/20 overflow-hidden fade-in">
+        <img src="image/おすすめコース／メニューハイライト用.jpeg" alt="月コース" class="w-full h-56 object-cover" loading="lazy">
+        <div class="p-8 text-center">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-2">TSUKI</p>
+          <h3 class="font-serif-jp text-2xl mb-4">月コース</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="font-en text-3xl text-gold mb-1">¥8,800</p>
+          <p class="text-xs text-ivory/50 mb-6">(税込・全8品)</p>
+          <ul class="text-sm text-ivory/75 space-y-2 text-left mb-8">
+            <li>・前菜三種盛り</li>
+            <li>・本日の刺し</li>
+            <li>・上ロース／上カルビ</li>
+            <li>・季節の焼き野菜</li>
+            <li>・〆の冷麺もしくはご飯</li>
+            <li>・本日のデザート</li>
+          </ul>
+          <a href="#contact" class="btn-outline-gold inline-block px-8 py-3 text-xs tracking-widest">このコースで予約</a>
+        </div>
+      </div>
+
+      <!-- 雪 (人気) -->
+      <div class="card-hover bg-base-2 border border-gold overflow-hidden relative fade-in">
+        <div class="absolute top-4 right-4 z-10 bg-gold text-base px-3 py-1 text-xs tracking-widest font-medium">人気No.1</div>
+        <img src="image/おすすめコース／メニューハイライト用2.jpeg" alt="雪コース" class="w-full h-56 object-cover" loading="lazy">
+        <div class="p-8 text-center">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-2">YUKI</p>
+          <h3 class="font-serif-jp text-2xl mb-4">雪コース</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="font-en text-3xl text-gold mb-1">¥13,200</p>
+          <p class="text-xs text-ivory/50 mb-6">(税込・全10品)</p>
+          <ul class="text-sm text-ivory/75 space-y-2 text-left mb-8">
+            <li>・季節の前菜五種</li>
+            <li>・特選赤身刺し</li>
+            <li>・特上タン塩・ハラミ</li>
+            <li>・A5シャトーブリアン</li>
+            <li>・選べる〆(石焼ビビンバ等)</li>
+            <li>・特製デザート</li>
+          </ul>
+          <a href="#contact" class="btn-gold inline-block px-8 py-3 text-xs tracking-widest font-medium">このコースで予約</a>
+        </div>
+      </div>
+
+      <!-- 花 -->
+      <div class="card-hover bg-base-2 border border-gold/20 overflow-hidden fade-in">
+        <img src="image/おすすめコース／メニューハイライト用3.jpeg" alt="花コース" class="w-full h-56 object-cover" loading="lazy">
+        <div class="p-8 text-center">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-2">HANA</p>
+          <h3 class="font-serif-jp text-2xl mb-4">花コース</h3>
+          <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+          <p class="font-en text-3xl text-gold mb-1">¥19,800</p>
+          <p class="text-xs text-ivory/50 mb-6">(税込・全12品)</p>
+          <ul class="text-sm text-ivory/75 space-y-2 text-left mb-8">
+            <li>・季節の八寸</li>
+            <li>・特選盛り合わせ三種</li>
+            <li>・希少部位食べ比べ</li>
+            <li>・A5シャトーブリアン極</li>
+            <li>・季節の土鍋ご飯</li>
+            <li>・選べるデザート</li>
+          </ul>
+          <a href="#contact" class="btn-outline-gold inline-block px-8 py-3 text-xs tracking-widest">このコースで予約</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-ivory/50 text-xs mt-12">※コース内容は仕入れ状況により一部変更となる場合がございます。<br class="md:hidden">アレルギー対応も承りますのでお気軽にご相談ください。</p>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== Menu Highlight ===== -->
+<section id="menu" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">MENU HIGHLIGHT</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">お品書き</h2>
+      <p class="mt-8 text-ivory/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+        暁月が誇る、選りすぐりの逸品をご紹介いたします。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+      <!-- 1 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/おすすめコース／メニューハイライト用4.jpeg" alt="A5シャトーブリアン" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">SIGNATURE</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">A5シャトーブリアン</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">最高峰の希少部位を炭火で香ばしく</p>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/こだわりセクション用（3選から抜粋）.jpeg" alt="特上タン塩" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">CLASSIC</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">特上厚切りタン塩</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">中心の柔らかな部分のみを贅沢に</p>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/おすすめコース／メニューハイライト用.jpeg" alt="特選赤身刺し" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">RAW</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">特選赤身の握り三種</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">和牛本来の旨みを生でご堪能</p>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/こだわりセクション用（3選から抜粋）_2.jpeg" alt="希少部位食べ比べ" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">RARE CUT</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">希少部位 食べ比べ五種</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">ザブトン・ミスジ等を一皿で</p>
+        </div>
+      </div>
+      <!-- 5 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/おすすめコース／メニューハイライト用2.jpeg" alt="土鍋ご飯" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">SHIME</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">季節の土鍋ご飯</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">食事の最後を彩る、季節の一品</p>
+        </div>
+      </div>
+      <!-- 6 -->
+      <div class="group relative overflow-hidden border border-gold/20 fade-in">
+        <img src="image/おすすめコース／メニューハイライト用3.jpeg" alt="和牛のすき焼き仕立て" class="w-full h-64 md:h-80 object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <p class="font-en text-gold text-xs tracking-[0.3em] mb-1">SPECIAL</p>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-ivory mb-1">和牛のすき焼き仕立て</h3>
+          <p class="text-ivory/70 text-xs md:text-sm">玉子に絡めて、贅沢な余韻を</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== 個室紹介 ===== -->
+<section id="room" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">PRIVATE ROOM</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">個室のご案内</h2>
+      <p class="mt-8 text-ivory/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+        ご利用人数に合わせ、三タイプの完全個室をご用意。<br class="hidden md:block">
+        接待・記念日・ご会食の大切な時間を、ゆったりとお過ごしいただけます。
+      </p>
+    </div>
+
+    <!-- 個室の雰囲気をひと目で伝える大型ビジュアル -->
+    <div class="relative w-full aspect-[16/9] md:aspect-[21/8] overflow-hidden border border-gold/20 mb-12 fade-in">
+      <img src="image/個室紹介用.jpeg" alt="炭火焼肉 暁月 個室の雰囲気" class="w-full h-full object-cover" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-base via-base/30 to-transparent"></div>
+      <div class="absolute bottom-6 md:bottom-10 left-6 md:left-10 right-6 md:right-10">
+        <p class="font-en text-gold text-xs tracking-[0.3em] mb-2">SERENE &amp; PRIVATE</p>
+        <p class="font-serif-jp text-xl md:text-3xl text-ivory leading-snug">大切な人と、心ゆくまで。</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+      <!-- 2名 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="flex items-baseline justify-between mb-4">
+          <h3 class="font-serif-jp text-xl md:text-2xl">二名様 個室</h3>
+          <span class="font-en text-gold text-sm tracking-widest">FOR 2</span>
+        </div>
+        <div class="w-10 h-px bg-gold mb-6"></div>
+        <p class="text-ivory/70 text-sm leading-relaxed mb-6">
+          記念日デートや特別な夜に。落ち着いた間接照明と、向かい合いやすい掘りごたつ席を備えた、上質な空間です。
+        </p>
+        <ul class="text-xs text-ivory/55 space-y-1">
+          <li>・掘りごたつ席</li>
+          <li>・記念日サプライズ対応可</li>
+          <li>・全席禁煙(喫煙ブース別途)</li>
+        </ul>
+      </div>
+      <!-- 4名 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="flex items-baseline justify-between mb-4">
+          <h3 class="font-serif-jp text-xl md:text-2xl">四名様 個室</h3>
+          <span class="font-en text-gold text-sm tracking-widest">FOR 4</span>
+        </div>
+        <div class="w-10 h-px bg-gold mb-6"></div>
+        <p class="text-ivory/70 text-sm leading-relaxed mb-6">
+          少人数の接待やご家族のお祝いに最適。広々とした座敷と無煙ロースターで、お召し物にも配慮した設計です。
+        </p>
+        <ul class="text-xs text-ivory/55 space-y-1">
+          <li>・無煙ロースター完備</li>
+          <li>・テーブル/掘りごたつ選択可</li>
+          <li>・接待利用に最適</li>
+        </ul>
+      </div>
+      <!-- 8名 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="flex items-baseline justify-between mb-4">
+          <h3 class="font-serif-jp text-xl md:text-2xl">八名様 個室</h3>
+          <span class="font-en text-gold text-sm tracking-widest">FOR 8</span>
+        </div>
+        <div class="w-10 h-px bg-gold mb-6"></div>
+        <p class="text-ivory/70 text-sm leading-relaxed mb-6">
+          会社のご会食や同窓会など、人数の多い席にも。プロジェクター・音響設備の貸出にも対応しております。
+        </p>
+        <ul class="text-xs text-ivory/55 space-y-1">
+          <li>・最大10名様まで利用可</li>
+          <li>・AV機器貸出(要予約)</li>
+          <li>・記念撮影スペース有</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== Voice ===== -->
+<section id="voice" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">CUSTOMER'S VOICE</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">お客様の声</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- 1 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="text-gold text-3xl font-en leading-none mb-4">"</div>
+        <p class="text-ivory/80 text-sm leading-relaxed mb-6">
+          大切な取引先の接待で利用しました。完全個室の佇まいと、職人さんの的確な火入れに先方も大変ご満足いただけ、無事に商談もまとまりました。次はプライベートでも訪れたい一軒です。
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-gold/15">
+          <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-en text-sm">T.M</div>
+          <div>
+            <p class="text-ivory text-sm">T.M 様</p>
+            <p class="text-ivory/50 text-xs">40代男性 / 接待利用</p>
+          </div>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="text-gold text-3xl font-en leading-none mb-4">"</div>
+        <p class="text-ivory/80 text-sm leading-relaxed mb-6">
+          結婚記念日に伺いました。雪コースのシャトーブリアンは口の中でとろけるような感動で、サプライズのデザートプレートまで…一生忘れられない夜になりました。スタッフの方々の心遣いにも感謝しています。
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-gold/15">
+          <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-en text-sm">S.K</div>
+          <div>
+            <p class="text-ivory text-sm">S.K 様</p>
+            <p class="text-ivory/50 text-xs">30代女性 / 記念日利用</p>
+          </div>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="card-hover bg-base-2 border border-gold/20 p-8 fade-in">
+        <div class="text-gold text-3xl font-en leading-none mb-4">"</div>
+        <p class="text-ivory/80 text-sm leading-relaxed mb-6">
+          家族の還暦祝いで八名個室を予約。両親が「こんなに美味しい焼肉は初めて」と感激しておりました。料理はもちろん、空間やお手洗いに至るまで上品で、世代を超えて楽しめるお店だと感じました。
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-gold/15">
+          <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-en text-sm">Y.H</div>
+          <div>
+            <p class="text-ivory text-sm">Y.H 様</p>
+            <p class="text-ivory/50 text-xs">50代男性 / 家族のお祝い</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== Access ===== -->
+<section id="access" class="py-24 md:py-32 bg-base">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-20 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">ACCESS &amp; HOURS</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">アクセス・営業時間</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 md:gap-14 items-start">
+      <!-- 地図 -->
+      <div class="fade-in">
+        <div class="w-full aspect-[4/3] border border-gold/30 overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%8D%97%E9%9D%92%E5%B1%B17-12-5&output=embed"
+            width="100%" height="100%" style="border:0; filter: grayscale(0.4) brightness(0.85);"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="炭火焼肉 暁月 アクセスマップ"></iframe>
+        </div>
+        <p class="text-ivory/55 text-xs mt-3">※地図はイメージです。正確な所在地は予約時にご案内いたします。</p>
+      </div>
+
+      <!-- 情報 -->
+      <div class="space-y-6 fade-in">
+        <div>
+          <h3 class="font-serif-jp text-xl md:text-2xl text-gold mb-2">炭火焼肉 暁月</h3>
+          <p class="text-ivory/75 text-sm leading-relaxed">〒107-0062 東京都港区南青山 7-12-5 翠ビル 1F</p>
+        </div>
+
+        <div class="border-t border-gold/20 pt-6 space-y-4">
+          <div class="grid grid-cols-[100px_1fr] gap-3 text-sm">
+            <p class="text-gold font-en tracking-widest">TEL</p>
+            <p class="text-ivory/85">092-XXX-XXXX</p>
+          </div>
+          <div class="grid grid-cols-[100px_1fr] gap-3 text-sm">
+            <p class="text-gold font-en tracking-widest">HOURS</p>
+            <p class="text-ivory/85">
+              ディナー 17:00 - 23:00 (L.O. 22:00)<br>
+              ランチ 11:30 - 14:00 (土日祝のみ)
+            </p>
+          </div>
+          <div class="grid grid-cols-[100px_1fr] gap-3 text-sm">
+            <p class="text-gold font-en tracking-widest">CLOSED</p>
+            <p class="text-ivory/85">毎週月曜日 (祝日の場合は翌日)</p>
+          </div>
+          <div class="grid grid-cols-[100px_1fr] gap-3 text-sm">
+            <p class="text-gold font-en tracking-widest">ACCESS</p>
+            <p class="text-ivory/85">
+              地下鉄空港線「赤坂駅」より徒歩5分<br>
+              西鉄バス「天神」停留所より徒歩7分
+            </p>
+          </div>
+          <div class="grid grid-cols-[100px_1fr] gap-3 text-sm">
+            <p class="text-gold font-en tracking-widest">PARKING</p>
+            <p class="text-ivory/85">
+              提携駐車場 6台分完備 (お食事の方 2時間無料)<br>
+              <span class="text-ivory/55 text-xs">※満車の際は近隣コインパーキングをご利用ください</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reservation CTA ===== -->
+<section id="reserve" class="relative py-24 md:py-32 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-base via-base-2 to-base"></div>
+  <div class="absolute inset-0 opacity-20">
+    <img src="image/ヒーローセクション用.jpeg" alt="" class="w-full h-full object-cover" loading="lazy">
+  </div>
+
+  <div class="relative max-w-4xl mx-auto px-5 lg:px-8 text-center fade-in">
+    <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">RESERVATION</p>
+    <h2 class="font-serif-jp text-3xl md:text-5xl font-light leading-snug mb-6">
+      特別な夜の、ご予約を承ります
+    </h2>
+    <div class="w-16 h-px bg-gold mx-auto mb-8"></div>
+    <p class="text-ivory/75 text-sm md:text-base leading-relaxed mb-12 max-w-xl mx-auto">
+      お席には限りがございます。記念日・接待でのご利用は、<br class="hidden md:block">
+      お早めのご予約をおすすめいたします。
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+      <!-- TEL -->
+      <a href="tel:092-000-0000" class="group block bg-base-2 border border-gold/30 p-8 hover:border-gold transition">
+        <div class="text-gold mb-3 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <p class="font-en text-xs tracking-widest text-gold mb-2">TEL RESERVATION</p>
+        <p class="font-serif-jp text-2xl md:text-3xl text-ivory mb-2 group-hover:text-gold transition">092-XXX-XXXX</p>
+        <p class="text-ivory/55 text-xs">受付 17:00 - 22:00 (定休日除く)</p>
+      </a>
+
+      <!-- WEB -->
+      <a href="#" class="group block bg-gold p-8 hover:bg-gold-soft transition">
+        <div class="text-base mb-3 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+        </div>
+        <p class="font-en text-xs tracking-widest text-base mb-2">ONLINE RESERVATION</p>
+        <p class="font-serif-jp text-2xl md:text-3xl text-base mb-2">ネット予約</p>
+        <p class="text-base/70 text-xs">24時間受付 / 即時予約確定</p>
+      </a>
+    </div>
+
+    <p class="text-ivory/45 text-xs mt-10 leading-relaxed">
+      ※ 7名様以上の宴会、貸切ご希望の場合はお電話にてご相談ください。<br>
+      ※ アレルギー・苦手食材へは可能な限り対応いたします。
+    </p>
+  </div>
+</section>
+
+<div class="section-divider max-w-5xl mx-auto"></div>
+
+<!-- ===== Contact Form ===== -->
+<section id="contact" class="py-24 md:py-32 bg-base">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-16 fade-in">
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">RESERVATION</p>
+      <h2 class="font-serif-jp text-3xl md:text-4xl font-light gold-line">ご予約はこちら</h2>
+      <p class="mt-8 text-ivory/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+        ご予約はこちらのフォームより承ります。<br class="hidden md:block">
+        担当者より確認後、2営業日以内にご連絡いたします。
+      </p>
+    </div>
+
+    <!-- フォーム -->
+    <form id="contactForm" action="https://formspree.io/f/mvzlwdry" method="POST" class="space-y-7 fade-in" novalidate>
+      <input type="hidden" name="_language" value="ja">
+
+      <!-- お名前 -->
+      <div>
+        <label for="cf-name" class="block font-serif-jp text-sm text-ivory/80 mb-2">
+          お名前<span class="text-gold text-xs tracking-widest ml-2">必須</span>
+        </label>
+        <input type="text" id="cf-name" name="name" placeholder="山田 太郎"
+               class="cf-input w-full bg-base-2 border border-gold/30 text-ivory placeholder-ivory/30 px-4 py-3 text-sm focus:outline-none focus:border-gold transition"
+               autocomplete="name">
+        <p class="text-red-400 text-xs mt-1.5 hidden" id="cf-name-error"></p>
+      </div>
+
+      <!-- 電話番号 -->
+      <div>
+        <label for="cf-phone" class="block font-serif-jp text-sm text-ivory/80 mb-2">
+          電話番号<span class="text-gold text-xs tracking-widest ml-2">必須</span>
+        </label>
+        <input type="tel" id="cf-phone" name="phone" placeholder="090-1234-5678"
+               class="cf-input w-full bg-base-2 border border-gold/30 text-ivory placeholder-ivory/30 px-4 py-3 text-sm focus:outline-none focus:border-gold transition"
+               autocomplete="tel">
+        <p class="text-red-400 text-xs mt-1.5 hidden" id="cf-phone-error"></p>
+      </div>
+
+      <!-- メールアドレス -->
+      <div>
+        <label for="cf-email" class="block font-serif-jp text-sm text-ivory/80 mb-2">
+          メールアドレス<span class="text-gold text-xs tracking-widest ml-2">必須</span>
+        </label>
+        <input type="email" id="cf-email" name="email" placeholder="example@email.com"
+               class="cf-input w-full bg-base-2 border border-gold/30 text-ivory placeholder-ivory/30 px-4 py-3 text-sm focus:outline-none focus:border-gold transition"
+               autocomplete="email">
+        <p class="text-red-400 text-xs mt-1.5 hidden" id="cf-email-error"></p>
+      </div>
+
+      <!-- ご利用日 / ご利用時間 -->
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label for="cf-date" class="block font-serif-jp text-sm text-ivory/80 mb-2">ご利用日</label>
+          <input type="date" id="cf-date" name="date"
+                 class="cf-input w-full bg-base-2 border border-gold/30 text-ivory px-4 py-3 text-sm focus:outline-none focus:border-gold transition">
+          <p class="text-red-400 text-xs mt-1.5 hidden" id="cf-date-error"></p>
+        </div>
+        <div>
+          <label for="cf-time" class="block font-serif-jp text-sm text-ivory/80 mb-2">ご利用時間</label>
+          <div class="select-wrap">
+            <select id="cf-time" name="time"
+                    class="cf-input w-full bg-base-2 border border-gold/30 text-ivory px-4 py-3 pr-8 text-sm focus:outline-none focus:border-gold transition appearance-none">
+              <option value="">選択してください</option>
+              <option value="17:00">17:00</option>
+              <option value="17:30">17:30</option>
+              <option value="18:00">18:00</option>
+              <option value="18:30">18:30</option>
+              <option value="19:00">19:00</option>
+              <option value="19:30">19:30</option>
+              <option value="20:00">20:00</option>
+              <option value="20:30">20:30</option>
+              <option value="21:00">21:00</option>
+              <option value="21:30">21:30</option>
+              <option value="22:00">22:00</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- ご利用人数 / ご利用目的 -->
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label for="cf-guests" class="block font-serif-jp text-sm text-ivory/80 mb-2">ご利用人数</label>
+          <div class="select-wrap">
+            <select id="cf-guests" name="guests"
+                    class="cf-input w-full bg-base-2 border border-gold/30 text-ivory px-4 py-3 pr-8 text-sm focus:outline-none focus:border-gold transition appearance-none">
+              <option value="">選択してください</option>
+              <option value="1">1名</option>
+              <option value="2">2名</option>
+              <option value="3">3名</option>
+              <option value="4">4名</option>
+              <option value="5">5名</option>
+              <option value="6">6名</option>
+              <option value="7">7名</option>
+              <option value="8">8名</option>
+              <option value="9">9名</option>
+              <option value="10">10名</option>
+              <option value="11">11名</option>
+              <option value="12">12名</option>
+              <option value="13">13名</option>
+              <option value="14">14名</option>
+              <option value="15">15名</option>
+              <option value="16">16名</option>
+              <option value="17">17名</option>
+              <option value="18">18名</option>
+              <option value="19">19名</option>
+              <option value="20">20名</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="cf-purpose" class="block font-serif-jp text-sm text-ivory/80 mb-2">ご利用目的</label>
+          <div class="select-wrap">
+            <select id="cf-purpose" name="purpose"
+                    class="cf-input w-full bg-base-2 border border-gold/30 text-ivory px-4 py-3 pr-8 text-sm focus:outline-none focus:border-gold transition appearance-none">
+              <option value="">選択してください</option>
+              <option value="接待">接待</option>
+              <option value="記念日">記念日</option>
+              <option value="家族">家族</option>
+              <option value="その他">その他</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 個室希望 -->
+      <div>
+        <p class="font-serif-jp text-sm text-ivory/80 mb-3">個室希望</p>
+        <div class="flex flex-wrap gap-8">
+          <label class="flex items-center gap-2.5 cursor-pointer">
+            <input type="radio" name="private_room" value="あり" class="cf-radio w-4 h-4">
+            <span class="text-sm text-ivory/80">あり</span>
+          </label>
+          <label class="flex items-center gap-2.5 cursor-pointer">
+            <input type="radio" name="private_room" value="なし" class="cf-radio w-4 h-4">
+            <span class="text-sm text-ivory/80">なし</span>
+          </label>
+          <label class="flex items-center gap-2.5 cursor-pointer">
+            <input type="radio" name="private_room" value="どちらでも" class="cf-radio w-4 h-4" checked>
+            <span class="text-sm text-ivory/80">どちらでも</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- アレルギー -->
+      <div>
+        <label for="cf-allergy" class="block font-serif-jp text-sm text-ivory/80 mb-2">
+          アレルギー・苦手な食材<span class="text-ivory/40 text-xs ml-2">任意</span>
+        </label>
+        <textarea id="cf-allergy" name="allergy" rows="4"
+                  placeholder="例）えび・かに・小麦・乳製品など"
+                  class="cf-input w-full bg-base-2 border border-gold/30 text-ivory placeholder-ivory/30 px-4 py-3 text-sm focus:outline-none focus:border-gold transition resize-none"></textarea>
+      </div>
+
+      <!-- 送信エラー -->
+      <p id="cf-submit-error" class="text-red-400 text-sm text-center hidden"></p>
+
+      <!-- 送信ボタン -->
+      <div class="pt-2">
+        <button type="submit" id="cf-submit"
+                class="btn-gold w-full py-4 font-serif-jp text-sm tracking-[0.25em] font-medium disabled:opacity-60 disabled:cursor-not-allowed">
+          送信する
+        </button>
+        <p class="text-center text-ivory/40 text-xs mt-4 leading-relaxed">
+          送信内容は担当者が確認後、メールにてご返信いたします。<br>
+          Formspree 無料プランにより月50件まで受付可能です。
+        </p>
+      </div>
+    </form>
+
+    <!-- サンクスメッセージ -->
+    <div id="cf-thanks" class="hidden text-center py-20">
+      <div class="w-14 h-14 border border-gold rounded-full flex items-center justify-center mx-auto mb-8">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <p class="font-en text-gold text-sm tracking-[0.4em] mb-4">THANK YOU</p>
+      <h3 class="font-serif-jp text-2xl md:text-3xl text-ivory mb-6">ご予約を承りました</h3>
+      <div class="w-10 h-px bg-gold mx-auto mb-6"></div>
+      <p class="text-ivory/70 text-sm leading-loose">
+        ご予約内容を確認いたします。<br>
+        担当者より2営業日以内にご連絡いたしますので、<br>
+        しばらくお待ちくださいませ。
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="bg-base border-t border-gold/20 py-12">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-8">
+      <p class="font-en text-gold text-xs tracking-[0.4em] mb-2">SUMIBI YAKINIKU</p>
+      <p class="font-serif-jp text-xl text-ivory">炭火焼肉 暁月</p>
+      <div class="w-10 h-px bg-gold mx-auto my-4"></div>
+      <p class="text-ivory/55 text-xs">東京都港区南青山 7-12-5 翠ビル 1F / TEL: 03-XXX-XXXX</p>
+    </div>
+    <div class="flex justify-center gap-8 text-xs text-ivory/55 mb-8">
+      <a href="#about" class="hover:text-gold transition">こだわり</a>
+      <a href="#course" class="hover:text-gold transition">コース</a>
+      <a href="#room" class="hover:text-gold transition">個室</a>
+      <a href="#access" class="hover:text-gold transition">アクセス</a>
+      <a href="#contact" class="hover:text-gold transition">ご予約フォーム</a>
+    </div>
+    <p class="text-center text-ivory/40 text-xs font-en tracking-widest">&copy; 2026 AKATSUKI. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Contact Form
+  (function () {
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+
+    // Set today as minimum selectable date
+    const dateInput = document.getElementById('cf-date');
+    if (dateInput) {
+      dateInput.min = new Date().toISOString().split('T')[0];
+    }
+
+    function setError(id, msg) {
+      const input = document.getElementById(id);
+      const errEl = document.getElementById(id + '-error');
+      if (input) input.classList.add('cf-invalid');
+      if (errEl) { errEl.textContent = msg; errEl.classList.remove('hidden'); }
+    }
+
+    function clearError(id) {
+      const input = document.getElementById(id);
+      const errEl = document.getElementById(id + '-error');
+      if (input) input.classList.remove('cf-invalid');
+      if (errEl) { errEl.textContent = ''; errEl.classList.add('hidden'); }
+    }
+
+    function validate() {
+      let ok = true;
+      ['cf-name', 'cf-phone', 'cf-email', 'cf-date'].forEach(clearError);
+
+      const name = document.getElementById('cf-name').value.trim();
+      if (!name) { setError('cf-name', 'お名前をご入力ください'); ok = false; }
+
+      const phone = document.getElementById('cf-phone').value.trim();
+      if (!phone) {
+        setError('cf-phone', '電話番号をご入力ください'); ok = false;
+      } else {
+        const digits = phone.replace(/\D/g, '');
+        if (digits.length < 10 || digits.length > 11) {
+          setError('cf-phone', '正しい電話番号の形式でご入力ください（例：090-1234-5678）'); ok = false;
+        }
+      }
+
+      const email = document.getElementById('cf-email').value.trim();
+      if (!email) {
+        setError('cf-email', 'メールアドレスをご入力ください'); ok = false;
+      } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        setError('cf-email', '正しいメールアドレスの形式でご入力ください'); ok = false;
+      }
+
+      const dateVal = document.getElementById('cf-date').value;
+      if (dateVal) {
+        const selected = new Date(dateVal + 'T00:00:00');
+        const today = new Date(); today.setHours(0, 0, 0, 0);
+        if (selected < today) { setError('cf-date', '過去の日付は選択できません'); ok = false; }
+      }
+
+      return ok;
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      if (!validate()) {
+        const first = form.querySelector('.cf-invalid');
+        if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      const btn = document.getElementById('cf-submit');
+      const errMsg = document.getElementById('cf-submit-error');
+      btn.textContent = '送信中...';
+      btn.disabled = true;
+      errMsg.classList.add('hidden');
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          form.classList.add('hidden');
+          const thanks = document.getElementById('cf-thanks');
+          thanks.classList.remove('hidden');
+          thanks.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          const data = await res.json().catch(() => ({}));
+          errMsg.textContent = data.error || '送信に失敗しました。お時間をおいて再度お試しください。';
+          errMsg.classList.remove('hidden');
+          btn.textContent = '送信する';
+          btn.disabled = false;
+        }
+      } catch (_) {
+        errMsg.textContent = '通信エラーが発生しました。しばらくしてからお試しください。';
+        errMsg.classList.remove('hidden');
+        btn.textContent = '送信する';
+        btn.disabled = false;
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
